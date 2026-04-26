@@ -1,4 +1,4 @@
-# py-project-template
+# gnn-learn
 
 ## Use local
 

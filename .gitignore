@@ -177,3 +177,4 @@ logs/
 .vscode/*
 !.vscode/.gitkeep
 docker-stack.yml
+Hands-On-Graph-Neural-Networks-Using-Python/
